@@ -10,12 +10,11 @@ See README.md
 ![Step A1](img/stepA1.jpeg)
 1. Attach the **Shaft** to the dynamixel motor horn by attaching the base to the dynamixel horn with the screws provided with the motor. Ensure the shaft is fully seated on the horn.
 ![Step A2](img/stepA2.jpeg)
-1. Slide the **Spool** onto the shaft. 
+1. Slide the first half of the spool onto the shaft. 
 ![Step A3](img/stepA3.jpeg)
-1. Place the **other half of the shaft** into the spool and insert 1 bearing into the circular slot of the **Bicep Dynamixel Branch**. //find name of "other half of shaft"
+1. Place the other half of the spool into the shaft and insert 1 bearing into the circular slot of the **Bicep Dynamixel Branch**. 
 ![Step A4](img/stepA4.jpeg)
 1. Insert 1 bearing into each of the 2 circular slots in the **Bicep Balance Branch**
-*picture here - March 1 11:11*
 ![Step A5](img/stepA5.jpeg)
 1. Slide **Upper Arm Connector Attachment** onto the **Bicep Dynamixel Branch** //connect with screws?
 ![Step A6](img/stepA6.jpeg)
